@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily AI Brief"
+  short_description: "Create a ranked daily AI news brief"
+  default_prompt: "Use $daily-ai-brief to create today’s AI brief, compare recent Bilibili coverage, and recommend the strongest video opportunity."

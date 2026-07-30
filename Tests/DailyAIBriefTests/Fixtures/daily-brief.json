@@ -1,0 +1,47 @@
+{
+  "date": "July 30, 2026",
+  "window": "Signals from July 29",
+  "timezone": "Asia/Shanghai",
+  "updatedLabel": "Updated at 09:00 Wuhan time",
+  "stories": [
+    {
+      "company": "OpenAI",
+      "headline": "A representative AI product update",
+      "summary": "A concise, sourced explanation of what changed and why it matters.",
+      "rank": 1,
+      "signal": "High viewer interest",
+      "sourceUrl": "https://openai.com/news/"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "Test the feature in a real workflow",
+      "angle": "Replace abstract claims with a practical creator experiment.",
+      "format": "Hands-on test",
+      "fit": "AI / tech",
+      "coverage": "Under-covered on Bilibili"
+    },
+    {
+      "title": "Explain what changed",
+      "angle": "Give Chinese viewers a clear before-and-after comparison.",
+      "format": "Explainer",
+      "fit": "AI / tech",
+      "coverage": "Early opportunity"
+    },
+    {
+      "title": "What it means for families",
+      "angle": "Connect the release to everyday work and family life.",
+      "format": "Lifestyle analysis",
+      "fit": "Lifestyle / family",
+      "coverage": "Distinctive brand angle"
+    }
+  ],
+  "topPick": {
+    "eyebrow": "BEST VIDEO OPPORTUNITY",
+    "title": "I tested the newest AI release in a real creator workflow",
+    "promise": "A useful verdict grounded in actual production work.",
+    "hook": "Everyone is repeating the announcement. I wanted to know whether it saves any real time.",
+    "thumbnailText": "真的省时间吗？",
+    "whyNow": "Timely, useful and differentiated"
+  }
+}
